@@ -6,4 +6,20 @@ This project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.htm
 
 ## [Unreleased]
 
-[Unreleased]: https://github.com/nestwork-xyz/app/compare/initial-commit...HEAD
+### Changed
+
+- Added missing [0.1.0] change notes to this CHANGELOG file
+- Fixed version and tag links in this CHANGELOG file
+
+### Removed
+
+- Unneeded `src/app/(auth)/login.tsx` file, this resolves the Next.js build failure both locally and on Vercel
+
+## [0.1.0] - 2026-04-16
+
+### Added
+
+- Initial project launched
+
+[Unreleased]: https://github.com/stephen-wm/devlinks/compare/v0.1.0...HEAD
+[0.1.0]: https://github.com/stephen-wm/devlinks/releases/tag/v0.1.0
